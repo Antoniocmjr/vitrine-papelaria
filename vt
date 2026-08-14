@@ -4,3 +4,9 @@ git commit -m "Primeiro commit - Vitrine WhatsApp"
 git branch -M main
 git remote add origin https://github.com/Antoniocmjr/vitrine-papelaria.git
 git push -u origin main
+mv vt/* .
+rmdir vt
+git add .
+git commit -m "Move arquivos para a raiz do projeto"
+git checkout -b main
+git push -u origin main
